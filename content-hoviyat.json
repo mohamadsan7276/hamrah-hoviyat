@@ -139,6 +139,18 @@
    "kind": "pdf",
    "title": "سؤال‌های متن درس چهارم",
    "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/soalat-matn-hoviyat-dars4.pdf"
+  },
+  {
+   "lesson": 4,
+   "kind": "podcast",
+   "title": "راز شکاف میان فرهنگ آرمانی و واقعی",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/podcast-hoviyat-dars4.m4a"
+  },
+  {
+   "lesson": 4,
+   "kind": "video",
+   "title": "مکانیسم حقیقت فرهنگی",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/video-hoviyat-dars4.mp4"
   }
  ],
  "quizzes": [],
