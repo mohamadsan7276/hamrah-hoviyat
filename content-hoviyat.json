@@ -115,6 +115,18 @@
    "kind": "pdf",
    "title": "سؤال‌های متن درس سوم",
    "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/soalat-matn-hoviyat-dars3.pdf"
+  },
+  {
+   "lesson": 3,
+   "kind": "podcast",
+   "title": "جامعه سخت‌افزار است و فرهنگ نرم‌افزار",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/podcast-hoviyat-dars3.m4a"
+  },
+  {
+   "lesson": 3,
+   "kind": "video",
+   "title": "جامعه و فرهنگ: هویت مشترک",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/video-hoviyat-dars3.mp4"
   }
  ],
  "quizzes": [],
