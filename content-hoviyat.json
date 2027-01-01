@@ -265,6 +265,18 @@
    "kind": "infographic",
    "title": "اینفوگرافیک درس نهم",
    "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/infographic-hoviyat-dars9.png"
+  },
+  {
+   "lesson": 9,
+   "kind": "podcast",
+   "title": "چرا از قدرت‌های نامرئی اطاعت می‌کنیم",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/podcast-hoviyat-dars9.m4a"
+  },
+  {
+   "lesson": 9,
+   "kind": "video",
+   "title": "معماری قدرت",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/video-hoviyat-dars9.mp4"
   }
  ],
  "quizzes": [],
