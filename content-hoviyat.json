@@ -211,6 +211,24 @@
    "kind": "pdf",
    "title": "سؤال‌های متن درس هفتم",
    "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/soalat-matn-hoviyat-dars7.pdf"
+  },
+  {
+   "lesson": 7,
+   "kind": "podcast",
+   "title": "از تزلزل هویت تا خودباختگی فرهنگی",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/podcast-hoviyat-dars7.m4a"
+  },
+  {
+   "lesson": 7,
+   "kind": "video",
+   "title": "هویت و ازخودبیگانگی فرهنگی",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/video-hoviyat-dars7.mp4"
+  },
+  {
+   "lesson": 7,
+   "kind": "infographic",
+   "title": "اینفوگرافیک درس هفتم",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/infographic-hoviyat-dars7.png"
   }
  ],
  "quizzes": [],
