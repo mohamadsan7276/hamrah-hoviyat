@@ -193,6 +193,18 @@
    "kind": "infographic",
    "title": "اینفوگرافیک درس ششم",
    "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/infographic-hoviyat-dars6.png"
+  },
+  {
+   "lesson": 6,
+   "kind": "podcast",
+   "title": "سیستم‌عامل جامعه و توهم اراده آزاد",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/podcast-hoviyat-dars6.m4a"
+  },
+  {
+   "lesson": 6,
+   "kind": "video",
+   "title": "ریشه‌های هویت فردی",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/video-hoviyat-dars6.mp4"
   }
  ],
  "quizzes": [],
