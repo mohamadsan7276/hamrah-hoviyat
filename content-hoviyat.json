@@ -169,6 +169,18 @@
    "kind": "infographic",
    "title": "اینفوگرافیک درس پنجم",
    "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/infographic-hoviyat-dars5.png"
+  },
+  {
+   "lesson": 5,
+   "kind": "podcast",
+   "title": "سیستم نامرئی جامعه در ساخت هویت",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/podcast-hoviyat-dars5.m4a"
+  },
+  {
+   "lesson": 5,
+   "kind": "video",
+   "title": "رازگشایی از هویت انسان",
+   "url": "https://raw.githubusercontent.com/mohamadsan7276/hamrah-hoviyat/main/video-hoviyat-dars5.mp4"
   }
  ],
  "quizzes": [],
